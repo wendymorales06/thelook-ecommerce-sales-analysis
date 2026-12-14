@@ -1,5 +1,4 @@
-# THELOOK ECOMMERCE – SALES PERFORMANCE ANALYSIS 2025
-
+# ANÁLISIS DEL DESEMPEÑO COMERCIAL – THELOOK ECOMMERCE 2025
 ## 1. Descripción del proyecto
 
 Proyecto de análisis de datos comerciales de TheLook Ecommerce, desarrollado con SQL en Google BigQuery y Excel.
