@@ -1,4 +1,4 @@
-# Reporte 03 — Evolución mensual de ventas
+# Evolución mensual de ventas
 
 ## Objetivo
 
